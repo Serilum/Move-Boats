@@ -1,6 +1,6 @@
-package com.natamus.moveboats.neoforge.events;
+package com.serilum.moveboats.neoforge.events;
 
-import com.natamus.moveboats.events.BoatEvent;
+import com.serilum.moveboats.events.BoatEvent;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionResult;
@@ -23,7 +23,7 @@ public class NeoForgeBoatEvent {
 	}
 
 	@SubscribeEvent
-	public static void onBoatClick(PlayerInteractEvent.EntityInteractSpecific e) {
+	public static void onBoatClick(PlayerInteractEvent.EntityInteract e) {
 		if (BoatEvent.onBoatClick(e.getEntity(), e.getLevel(), e.getHand(), e.getTarget(), null).equals(InteractionResult.SUCCESS)) {
 			e.setCanceled(true);
 		}
