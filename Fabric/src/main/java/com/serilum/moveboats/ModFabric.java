@@ -1,8 +1,8 @@
 package com.serilum.moveboats;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectivePlayerEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectivePlayerEvents;
 import com.serilum.moveboats.events.BoatEvent;
 import com.serilum.moveboats.util.Reference;
 import net.fabricmc.api.ModInitializer;

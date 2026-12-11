@@ -25,7 +25,7 @@ public class BoatEvent {
 
 		Entity pickedUpBoat = pickedUpBoats.get(playerName);
 		for (Entity passenger : pickedUpBoat.getPassengers()) {
-			if (passenger.is(player)) {
+			if (passenger == player) {
 				pickedUpBoats.remove(playerName);
 				return;
 			}

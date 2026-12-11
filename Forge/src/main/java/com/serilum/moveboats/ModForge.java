@@ -1,7 +1,7 @@
 package com.serilum.moveboats;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.moveboats.forge.events.ForgeBoatEvent;
 import com.serilum.moveboats.util.Reference;
 import net.minecraftforge.eventbus.api.bus.BusGroup;
