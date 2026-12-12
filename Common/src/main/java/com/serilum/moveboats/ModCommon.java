@@ -1,8 +1,11 @@
 package com.serilum.moveboats;
 
+import com.serilum.moveboats.config.ConfigHandler;
+
 public class ModCommon {
 
 	public static void init() {
+		ConfigHandler.initConfig();
 		load();
 	}
 
