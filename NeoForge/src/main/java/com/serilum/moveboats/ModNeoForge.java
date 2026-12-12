@@ -2,10 +2,12 @@ package com.serilum.moveboats;
 
 import com.serilum.collective.check.RegisterMod;
 import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.moveboats.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.moveboats.neoforge.events.NeoForgeBoatEvent;
 import com.serilum.moveboats.util.Reference;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModLoadingContext;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLLoadCompleteEvent;
 
@@ -21,6 +23,8 @@ public class ModNeoForge {
 
 		setGlobalConstants();
 		ModCommon.init();
+
+		IntegrateNeoForgeConfig.registerScreen(ModLoadingContext.get());
 
 		RegisterMod.register(Reference.NAME, Reference.MOD_ID, Reference.VERSION, Reference.ACCEPTED_VERSIONS);
 	}
