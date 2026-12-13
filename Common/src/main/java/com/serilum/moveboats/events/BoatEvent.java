@@ -1,6 +1,8 @@
 package com.serilum.moveboats.events;
 
+import com.serilum.collective.services.Services;
 import com.serilum.moveboats.config.ConfigHandler;
+import com.serilum.moveboats.util.Util;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
@@ -76,6 +78,10 @@ public class BoatEvent {
 		}
 
 		if (!player.isCrouching()) {
+			return InteractionResult.PASS;
+		}
+
+		if (Services.MODLOADER.isModLoaded("dismountentity") && Util.hasNonPlayerPassenger(target)) {
 			return InteractionResult.PASS;
 		}
 
